@@ -10,6 +10,7 @@ __pycache__/
 # cython generated cpp
 .vscode
 .idea
+runs
 
 # custom
 *.pkl
@@ -27,4 +28,6 @@ __pycache__/
 *.obj
 *.ply
 *.zip
+
+dataset/
 
